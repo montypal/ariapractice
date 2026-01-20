@@ -1,0 +1,341 @@
+Here is the updated HTML code. I have converted the "Constructed Response" section into **Part II: Multiple Choice (from Page 2)** and added a new "Part III" for the essay questions if you still want to practice writing them out.
+
+You can replace your previous `test.html` content with this entire block.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ch. 5 Ancient Israel Test - Complete</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f4f9;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+            border-left: 5px solid #3498db;
+            padding-left: 10px;
+        }
+        .section-desc {
+            font-style: italic;
+            color: #7f8c8d;
+            margin-bottom: 15px;
+        }
+        .question-block {
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: #fafafa;
+            border-radius: 5px;
+            border: 1px solid #eee;
+        }
+        .options label {
+            display: block;
+            cursor: pointer;
+            padding: 8px;
+            border-radius: 4px;
+            transition: background 0.2s;
+        }
+        .options label:hover {
+            background-color: #e8f4fc;
+        }
+        textarea {
+            width: 100%;
+            height: 100px;
+            margin-top: 10px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: inherit;
+        }
+        .hidden-answer {
+            display: none;
+            margin-top: 10px;
+            padding: 15px;
+            background-color: #e8f5e9;
+            border-left: 5px solid #4caf50;
+            color: #2e7d32;
+        }
+        .btn {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+            margin-right: 10px;
+        }
+        .btn:hover {
+            background-color: #2980b9;
+        }
+        .reveal-btn {
+            background-color: #95a5a6;
+            font-size: 14px;
+        }
+        .result {
+            font-weight: bold;
+            margin-top: 15px;
+            padding: 10px;
+            border-radius: 4px;
+        }
+        .correct { color: green; }
+        .incorrect { color: red; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Ch. 5 Ancient Israel Test</h1>
+
+    <h2>Part I: Vocabulary & Key People</h2>
+    <p class="section-desc">Based on the first page of notes.</p>
+    <form id="quizFormPart1">
+        
+        <div class="question-block">
+            <p><strong>1. Who did God tell to settle in Canaan?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p1_q1" value="wrong"> Moses</label>
+                <label><input type="radio" name="p1_q1" value="correct"> Abraham</label>
+                <label><input type="radio" name="p1_q1" value="wrong"> David</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p><strong>2. Where was Solomon's temple built?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p1_q2" value="wrong"> Caesarea</label>
+                <label><input type="radio" name="p1_q2" value="wrong"> Babylon</label>
+                <label><input type="radio" name="p1_q2" value="correct"> Jerusalem</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p><strong>3. Who preserved tradition and helped Jewish Scholars?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p1_q3" value="correct"> Yohannan Ben Zakkai</label>
+                <label><input type="radio" name="p1_q3" value="wrong"> King Herod</label>
+                <label><input type="radio" name="p1_q3" value="wrong"> Cyrus the Great</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p><strong>4. Who was King when Saul died?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p1_q4" value="correct"> David</label>
+                <label><input type="radio" name="p1_q4" value="wrong"> Solomon</label>
+                <label><input type="radio" name="p1_q4" value="wrong"> Joshua</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p><strong>5. What empire conquered Judah?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p1_q5" value="wrong"> The Romans</label>
+                <label><input type="radio" name="p1_q5" value="correct"> New Babylonians</label>
+                <label><input type="radio" name="p1_q5" value="wrong"> The Egyptians</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p><strong>6. Who brought the Israelites to the Promised Land after the Exodus?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p1_q6" value="correct"> Joshua</label>
+                <label><input type="radio" name="p1_q6" value="wrong"> Moses</label>
+                <label><input type="radio" name="p1_q6" value="wrong"> Abraham</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p><strong>7. What is the worship of a single God?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p1_q7" value="wrong"> Polytheism</label>
+                <label><input type="radio" name="p1_q7" value="correct"> Monotheism</label>
+                <label><input type="radio" name="p1_q7" value="wrong"> Atheism</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p><strong>8. Who governed Israel before Kings?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p1_q8" value="wrong"> Rabbis</label>
+                <label><input type="radio" name="p1_q8" value="correct"> Judges</label>
+                <label><input type="radio" name="p1_q8" value="wrong"> Prophets</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p><strong>9. Who was the Jewish Spiritual leader?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p1_q9" value="correct"> Rabbi</label>
+                <label><input type="radio" name="p1_q9" value="wrong"> Priest</label>
+                <label><input type="radio" name="p1_q9" value="wrong"> King</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p><strong>10. Where is King Herod's harbor?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p1_q10" value="wrong"> Jerusalem</label>
+                <label><input type="radio" name="p1_q10" value="wrong"> Jericho</label>
+                <label><input type="radio" name="p1_q10" value="correct"> Caesarea</label>
+            </div>
+        </div>
+    </form>
+
+    <h2>Part II: Concepts & History</h2>
+    <p class="section-desc">Based on the "Constructed Response" notes (Page 2).</p>
+    <form id="quizFormPart2">
+        
+        <div class="question-block">
+            <p><strong>11. Which text contains religious/moral guidance and forms the basis of Jewish Law?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p2_q1" value="correct"> The Torah</label>
+                <label><input type="radio" name="p2_q1" value="wrong"> The Talmud</label>
+                <label><input type="radio" name="p2_q1" value="wrong"> The Dead Sea Scrolls</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p><strong>12. What is the Talmud?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p2_q2" value="wrong"> The section of the Bible given to Moses</label>
+                <label><input type="radio" name="p2_q2" value="correct"> A collection of rabbis' writings explaining the Torah</label>
+                <label><input type="radio" name="p2_q2" value="wrong"> A book of songs by David</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p><strong>13. How did the Babylonian Exile affect tribal divisions among Jews?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p2_q3" value="wrong"> It made them stronger and more separate</label>
+                <label><input type="radio" name="p2_q3" value="correct"> Divisions disappeared, creating social and religious unity</label>
+                <label><input type="radio" name="p2_q3" value="wrong"> It caused a civil war between tribes</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p><strong>14. What important religious structure was first built during the Exile to promote faith?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p2_q4" value="wrong"> The First Temple</label>
+                <label><input type="radio" name="p2_q4" value="correct"> Synagogues</label>
+                <label><input type="radio" name="p2_q4" value="wrong"> The Great Pyramid</label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <p><strong>15. How did Cyrus the Great treat the Jews?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="p2_q5" value="correct"> With cultural tolerance, earning their respect</label>
+                <label><input type="radio" name="p2_q5" value="wrong"> He forced them to leave Babylonia immediately</label>
+                <label><input type="radio" name="p2_q5" value="wrong"> He banned their religious practices</label>
+            </div>
+        </div>
+        
+        <button type="button" class="btn" onclick="gradeAll()">Submit & Grade Test</button>
+        <div id="scoreDisplay" class="result"></div>
+    </form>
+
+    <h2>Part III: Essay Practice (Optional)</h2>
+    <div class="question-block">
+        <p><strong>Essay: Explain the difference between the Torah and the Talmud.</strong></p>
+        <textarea placeholder="Type your answer here..."></textarea>
+        <br>
+        <button class="btn reveal-btn" onclick="toggleAnswer('essay1')">Show Note Answer</button>
+        <div id="essay1" class="hidden-answer">
+            <p>The Torah is a section in the Hebrew bible containing religious/moral guidance and is the basis of Jewish law (Word of God to Moses). The Talmud is a collection of rabbis' writings explaining the Torah.</p>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    function gradeAll() {
+        let score = 0;
+        let total = 15; // 10 from part 1, 5 from part 2
+        
+        // Helper function to grade a section
+        function checkQuestion(name, correctValue, containerId) {
+            let radios = document.getElementsByName(name);
+            let isCorrect = false;
+            let questionDiv = radios[0].closest('.question-block');
+            
+            // Reset style
+            questionDiv.style.borderLeft = "none";
+
+            for (let radio of radios) {
+                if (radio.checked) {
+                    if (radio.value === 'correct') {
+                        score++;
+                        questionDiv.style.borderLeft = "5px solid green";
+                    } else {
+                        questionDiv.style.borderLeft = "5px solid red";
+                    }
+                }
+            }
+        }
+
+        // Grade Part 1 (1-10)
+        for (let i = 1; i <= 10; i++) {
+            checkQuestion('p1_q' + i);
+        }
+
+        // Grade Part 2 (1-5)
+        for (let i = 1; i <= 5; i++) {
+            checkQuestion('p2_q' + i);
+        }
+
+        let resultDiv = document.getElementById('scoreDisplay');
+        let percentage = Math.round((score / total) * 100);
+        
+        resultDiv.innerText = "You scored " + score + " out of " + total + " (" + percentage + "%)";
+        
+        if (percentage == 100) {
+            resultDiv.style.backgroundColor = "#d4edda"; // Green background
+            resultDiv.style.color = "#155724";
+        } else if (percentage >= 70) {
+             resultDiv.style.backgroundColor = "#fff3cd"; // Yellow background
+             resultDiv.style.color = "#856404";
+        } else {
+            resultDiv.style.backgroundColor = "#f8d7da"; // Red background
+            resultDiv.style.color = "#721c24";
+        }
+        
+        resultDiv.scrollIntoView({behavior: "smooth"});
+    }
+
+    function toggleAnswer(id) {
+        var x = document.getElementById(id);
+        if (x.style.display === "block") {
+            x.style.display = "none";
+        } else {
+            x.style.display = "block";
+        }
+    }
+</script>
+
+</body>
+</html>
+
+```
